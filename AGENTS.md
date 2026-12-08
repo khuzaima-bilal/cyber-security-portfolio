@@ -30,5 +30,4 @@ use the editor.
 <!-- LOVABLE:END -->
 # AGENTS
 
-- Portfolio content (profile, skills, projects, contacts) lives in src/components/portfolio/data.ts — edit content there, not in markup.
-- Single page at / with hash-anchor section nav — user asked for in-page section navigation.
+- "/" serves src/site/index.html verbatim via a server GET handler — owner's finished portfolio must not be redesigned. Keep netlify-site/index.html an identical copy (Netlify static deploy, see netlify.toml).
