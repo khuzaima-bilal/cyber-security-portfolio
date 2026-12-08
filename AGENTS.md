@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+# AGENTS
+
+- Portfolio content (profile, skills, projects, contacts) lives in src/components/portfolio/data.ts — edit content there, not in markup.
+- Single page at / with hash-anchor section nav — user asked for in-page section navigation.
